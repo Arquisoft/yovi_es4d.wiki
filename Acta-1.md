@@ -11,7 +11,7 @@ FECHA: 27/01/2026
 
 ## Reparto de tareas
 * Comenzar la elaboración de la documentación:
-  * El apartado 1. Introducción y objetivos será realizado por Andrea y Sara.
+  * El [apartado 1](https://github.com/Arquisoft/yovi_es4d/issues/3). Introducción y objetivos será realizado por Andrea y Sara.
   * El apartado 2. Restricciones de arquitectura será realizado por Sergio y Jorge.
   * Revisar entre todos el apartado 3.
 * Aprender Rust.
