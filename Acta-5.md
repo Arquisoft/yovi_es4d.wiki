@@ -24,6 +24,7 @@ Actualizar documentación : todos.
   - Punto 10 -> Sergio
   - Punto 11 -> Sara
   - Punto 12 -> Todos
+
 Hacer test para todos los apartados: todos.
   - Game --> Jorge y Sergio.
   - Gamey --> Jorge y Sergio.
