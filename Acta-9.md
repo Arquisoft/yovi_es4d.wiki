@@ -27,10 +27,10 @@ Sara
 * Implementar sistema de torneos --> Sara y Andrea.
 
 Andrea
-* Cambiar error de que cuando un usuario cambia la contraseña en la edición de perfil y la contraseña actual no coincide falla --> Sara y Andrea.
-* Mejorar la opción de añadir amigos (paginación) (back y front) → Andrea.
-* Notificaciones poner marcar todas como leídas y burbuja de notificaciones --> Andrea.
-* Poner aviso para cuando un usuario cambia el nombre y es el mismo que salte ese aviso --> Andrea.
+* Cambiar error de que cuando un usuario cambia la contraseña en la edición de perfil y la contraseña actual no coincide falla --> Sara y Andrea. DONE
+* Mejorar la opción de añadir amigos (paginación) (back y front) → Andrea. DONE
+* Notificaciones poner marcar todas como leídas y burbuja de notificaciones --> Andrea. DONE
+* Poner aviso para cuando un usuario cambia el nombre y es el mismo que salte ese aviso --> Andrea. DONE
 * Crear un ranking de usuarios (back y front) --> Sara y Andrea.
 * Implementar sistema de torneos --> Sara y Andrea.
 
