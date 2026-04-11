@@ -19,10 +19,11 @@ Todos
 * Hacer responsive el proyecto --> Todos.
 
 Sara
-* Arreglar el botón de inicio --> Sara.
-* Cambiar error de internacionalización de inicio y registro de sesión --> Sara.
-* Cambiar error de que cuando un usuario cambia la contraseña en la edición de perfil y la contraseña actual no coincide falla --> Sara y Andrea.
-* Internacionalizar ModeSelector y arreglar paginación del historial para que sea de backend --> Sara.
+* Arreglar el botón de inicio --> Sara. DONE
+* Cambiar error de internacionalización de inicio y registro de sesión --> Sara. DONE
+* Cambiar error de que cuando un usuario cambia la contraseña en la edición de perfil y la contraseña actual no coincide falla --> Sara y Andrea. DONE
+* Internacionalizar ModeSelector --> Sara. DONE
+* Arreglar paginación del historial para que sea de backend --> Sara.
 * Crear un ranking de usuarios (back y front) --> Sara y Andrea.
 * Implementar sistema de torneos --> Sara y Andrea.
 
