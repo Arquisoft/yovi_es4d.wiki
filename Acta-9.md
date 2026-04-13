@@ -36,6 +36,6 @@ Andrea
 * Implementar sistema de torneos --> Sara y Andrea.
 
 Sergio y Jorge
-* Hacer API de la aplicación --> Sergio y Jorge.
+* Hacer API de la aplicación --> Sergio y Jorge. DONE
 * Incluir un temporizador y posibilidad de ceder turno o generar un movimiento aleatorio si no se juega en un tiempo dado → Jorge y Sergio.
 * Guardar en historial para el otro jugador que no es host en una partida online --> Jorge y Sergio. DONE
