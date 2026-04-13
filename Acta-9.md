@@ -12,7 +12,7 @@ Todos
 * Mejorar y hacer test e2e --> Todos.
 * No guardar en la bbdd del historial las partidas offline y poner texto de que no se va a guardar --> Todos.
 * Arreglar SonarCube --> Todos.
-* Hacer y arreglar que el juego sea concurrente (falla cuando varias personas intentan jugar una partida) --> Todos.
+* Hacer y arreglar que el juego sea concurrente (falla cuando varias personas intentan jugar una partida) --> Todos. DONE
 * Configurar el nginx para que redireccione bien --> Todos.
 * Arreglar los puntos de los jugadores --> Todos.
 * Cambiar a https --> Todos.
@@ -38,4 +38,4 @@ Andrea
 Sergio y Jorge
 * Hacer API de la aplicación --> Sergio y Jorge.
 * Incluir un temporizador y posibilidad de ceder turno o generar un movimiento aleatorio si no se juega en un tiempo dado → Jorge y Sergio.
-* Guardar en historial para el otro jugador que no es host en una partida online --> Jorge y Sergio.
+* Guardar en historial para el otro jugador que no es host en una partida online --> Jorge y Sergio. DONE
