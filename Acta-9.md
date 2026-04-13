@@ -10,7 +10,7 @@ Todos
 * Actualizar documentación --> Todos.
 * Hacer pruebas de carga --> Todos.
 * Mejorar y hacer test e2e --> Todos.
-* No guardar en la bbdd del historial las partidas offline y poner texto de que no se va a guardar --> Todos.
+* No guardar en la bbdd del historial las partidas offline y poner texto de que no se va a guardar --> Todos. DONE
 * Arreglar SonarCube --> Todos.
 * Hacer y arreglar que el juego sea concurrente (falla cuando varias personas intentan jugar una partida) --> Todos. DONE
 * Configurar el nginx para que redireccione bien --> Todos.
