@@ -14,7 +14,7 @@ Todos
 * Arreglar SonarCube --> Todos.
 * Hacer y arreglar que el juego sea concurrente (falla cuando varias personas intentan jugar una partida) --> Todos. DONE
 * Configurar el nginx para que redireccione bien --> Todos.
-* Arreglar los puntos de los jugadores --> Todos.
+* Arreglar los puntos de los jugadores --> Todos. DONE
 * Cambiar a https --> Todos.
 * Hacer responsive el proyecto --> Todos.
 
