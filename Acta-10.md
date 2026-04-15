@@ -16,8 +16,8 @@ Todos
 
 Sara
 
-* Error de cuando no está iniciada la sesión deja ir a las notificaciones --> Sara.
-* Error que cuando se registra, se inicia sesión, se cierra sesión y se vuelve a registrar con el mismo correo no da aviso de 409 --> Sara.
+* Error de cuando no está iniciada la sesión deja ir a las notificaciones --> Sara. DONE
+* Error que cuando se registra, se inicia sesión, se cierra sesión y se vuelve a registrar con el mismo correo no da aviso de 409 --> Sara. DONE
 * Arreglar SonarCube --> Sara.
 * Empezar test de carga --> Sara.
 * Crear un ranking de usuarios (back y front) --> Sara y Andrea.
