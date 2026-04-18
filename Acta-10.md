@@ -33,7 +33,7 @@ Andrea
 
 Sergio y Jorge
 
-* Hacer responsive el proyecto --> Sergio y Jorge.
+* Hacer responsive el proyecto --> Sergio y Jorge. DONE
 * Mejorar y hacer test e2e de game (partidas) --> Sergio y Jorge.
-* Probar API de la aplicación --> Sergio y Jorge.
+* Probar API de la aplicación --> Sergio y Jorge. DONE
 * Incluir un temporizador y posibilidad de ceder turno o generar un movimiento aleatorio si no se juega en un tiempo dado → Jorge y Sergio.
