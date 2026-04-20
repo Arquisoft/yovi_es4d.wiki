@@ -25,9 +25,9 @@ Sara
 
 Andrea
 
-* Elegir quién quiere empezar la partida --> Andrea.
-* Configurar el nginx para que redireccione bien --> Andrea.
-* Hacer paginación de backend para historial y ponerlo en frontend --> Andrea.
+* Elegir quién quiere empezar la partida --> Andrea. DONE
+* Configurar el nginx para que redireccione bien --> Andrea. DONE
+* Hacer paginación de backend para historial y ponerlo en frontend --> Andrea. DONE
 * Crear un ranking de usuarios (back y front) --> Sara y Andrea.
 * Implementar sistema de torneos --> Sara y Andrea.
 
